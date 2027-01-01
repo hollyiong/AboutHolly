@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Holly Iong — Luxury Retail & Brand Management Leader. Clienteling, boutique operations, brand storytelling, and frontline team leadership.">
+  <title>Holly Iong — Luxury Retail & Brand Management Leader</title>
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       TOAST
+  ============================================================ -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#hero" aria-label="Holly Iong home">HOLLY IONG</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#impact">Impact</a>
+      <a href="#reel">Reel</a>
+      <a href="#competencies">Competencies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+         SWAP: replace the video source with your own .mp4
+         SWAP: replace poster with your own .jpg/.webp
+    ============================================================ -->
+    <section id="hero" class="hero">
+      <video class="hero-video" autoplay muted loop playsinline
+             poster="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=80&auto=format&fit=crop">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-in-a-luxury-clothing-store-34562-large.mp4" type="video/mp4">
+      </video>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Macau · LVMH Group · Six Years in Luxury Retail</p>
+        <h1>Holly Iong</h1>
+        <p class="hero-title">Luxury Retail &amp; Brand Management Leader</p>
+        <p class="hero-sub">
+          I turn high-traffic luxury environments into client relationships —
+          and client relationships into measurable brand equity.
+        </p>
+        <a href="#philosophy" class="hero-cta">Explore the work</a>
+      </div>
+
+      <a href="#philosophy" class="scroll-indicator" aria-label="Scroll to philosophy">
+        <span></span>
+        Scroll
+      </a>
+    </section>
+
+    <!-- ============================================================
+         EXECUTIVE PHILOSOPHY & BIO
+         SWAP: replace portrait with your own .jpg/.webp
+    ============================================================ -->
+    <section id="philosophy" class="section philosophy">
+      <div class="philosophy-grid">
+
+        <figure class="portrait reveal">
+          <!-- SWAP: editorial portrait placeholder -->
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=900&q=80&auto=format&fit=crop"
+               alt="Portrait of Holly Iong">
+          <figcaption>Macau SAR · Open to Relocation</figcaption>
+        </figure>
+
+        <div class="philosophy-copy reveal">
+          <p class="eyebrow">Executive Philosophy</p>
+          <h2>Service is a discipline, not a gesture.</h2>
+
+          <p>
+            Across six years with LVMH Group’s DFS, I led frontline teams across
+            beauty, sunglasses, and four luxury fashion boutiques — Bottega Veneta,
+            Chloé, Fendi, and Saint Laurent.
+          </p>
+
+          <p>
+            My work sits at the intersection of commercial performance and
+            client intimacy: building clienteling systems that convert attention
+            into appointments, appointments into relationships, and relationships
+            into repeat purchase.
+          </p>
+
+          <p>
+            I believe the boutique is not a point of sale. It is the place where
+            brand strategy becomes visible to the client — and where a team either
+            delivers that promise or breaks it.
+          </p>
+
+          <div class="signature">Holly Iong</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CAREER & BRAND IMPACT — FILTERABLE GALLERY
+         SWAP: card images with your own visuals
+    ============================================================ -->
+    <section id="impact" class="section impact">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected Impact</p>
+        <h2>Career &amp; Brand Impact</h2>
+        <p>
+          Filter by discipline. Open any card for the case study, metrics,
+          and visual references.
+        </p>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="flagship">Flagship Operations</button>
+        <button class="filter" data-filter="vip">VIP Clienteling</button>
+        <button class="filter" data-filter="visual">Visual Merchandising</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+
+        <!-- CARD 1 -->
+        <article class="card reveal" tabindex="0" data-category="vip" data-modal="funnel">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900&q=80&auto=format&fit=crop"
+                 alt="Clienteling conversation">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">VIP Clienteling</span>
+            <h3>Public-to-Private Funnel</h3>
+            <p>52% O2O conversion · $265K channel sales</p>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="card reveal" tabindex="0" data-category="vip" data-modal="vic-events">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900&q=80&auto=format&fit=crop"
+                 alt="Private client event">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">VIP Clienteling</span>
+            <h3>VIC Event Engine</h3>
+            <p>34% conversion · $152K from 162 guests</p>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="card reveal" tabindex="0" data-category="flagship" data-modal="productivity">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=900&q=80&auto=format&fit=crop"
+                 alt="Frontline team">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Flagship Operations</span>
+            <h3>Productivity Turnaround</h3>
+            <p>+40% YoY productivity · +24 pts ahead</p>
+          </div>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="card reveal" tabindex="0" data-category="visual" data-modal="sunglasses">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=900&q=80&auto=format&fit=crop"
+                 alt="Luxury sunglasses display">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Visual Merchandising</span>
+            <h3>Sunglasses #1 in Macau</h3>
+            <p>#1 rank · 33% of divisional sales</p>
+          </div>
+        </article>
+
+        <!-- CARD 5 -->
+        <article class="card reveal" tabindex="0" data-category="visual" data-modal="underperforming">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&q=80&auto=format&fit=crop"
+                 alt="Luxury boutique interior">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Visual Merchandising</span>
+            <h3>Underperforming Classes Recovery</h3>
+            <p>+36% top four classes · +13% cold zones</p>
+          </div>
+        </article>
+
+        <!-- CARD 6 -->
+        <article class="card reveal" tabindex="0" data-category="flagship" data-modal="team-pipeline">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=80&auto=format&fit=crop"
+                 alt="Team coaching">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Flagship Operations</span>
+            <h3>Team Couture Pipeline</h3>
+            <p>65% internal fill · 100% key-talent retention</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MEDIA & CAMPAIGN REEL
+         SWAP: videos with your own .mp4; images with .jpg/.webp
+    ============================================================ -->
+    <section id="reel" class="section reel">
+      <div class="section-head reveal">
+        <p class="eyebrow">Media &amp; Campaign Reel</p>
+        <h2>Store moments, trunk shows &amp; merchandising concepts</h2>
+      </div>
+
+      <div class="reel-track" id="reelTrack">
+
+        <article class="reel-item reveal">
+          <!-- SWAP: store opening / visual rhythm video -->
+          <video class="reel-video" muted loop playsinline preload="metadata"
+                 poster="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=1200&q=80&auto=format&fit=crop">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-in-a-luxury-clothing-store-34562-large.mp4" type="video/mp4">
+          </video>
+          <button class="reel-toggle" aria-label="Play video">Play</button>
+          <div class="reel-caption">
+            <span>Store Opening</span>
+            <h3>Immersive retail rhythm</h3>
+          </div>
+        </article>
+
+        <article class="reel-item reveal">
+          <!-- SWAP: private viewing video -->
+          <video class="reel-video" muted loop playsinline preload="metadata"
+                 poster="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200&q=80&auto=format&fit=crop">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-luxury-watch-close-up-34562-large.mp4" type="video/mp4">
+          </video>
+          <button class="reel-toggle" aria-label="Play video">Play</button>
+          <div class="reel-caption">
+            <span>Private Viewing</span>
+            <h3>Storytelling &amp; sensory engagement</h3>
+          </div>
+        </article>
+
+        <article class="reel-item reveal">
+          <!-- SWAP: photo lookbook image -->
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=80&auto=format&fit=crop"
+               alt="Trunk show lookbook">
+          <div class="reel-caption">
+            <span>Trunk Show</span>
+            <h3>Campaign reel — RedNote &amp; WeChat</h3>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CORE COMPETENCIES & METRICS
+    ============================================================ -->
+    <section id="competencies" class="section competencies">
+      <div class="section-head reveal">
+        <p class="eyebrow">Core Competencies</p>
+        <h2>What I bring to a maison</h2>
+      </div>
+
+      <div class="competency-grid">
+
+        <article class="competency reveal">
+          <span>01</span>
+          <h3>Omnichannel Luxury Strategy</h3>
+          <p>
+            Public-to-private funnels across RedNote, WeChat, WeCom, and
+            appointment-based retail. Proven at 52% O2O conversion.
+          </p>
+        </article>
+
+        <article class="competency reveal">
+          <span>02</span>
+          <h3>High-Net-Worth Clienteling</h3>
+          <p>
+            VIC segmentation, exclusive event design, and repeat-purchase
+            systems. 54% repeat rate; $152K from 162 VIC guests.
+          </p>
+        </article>
+
+        <article class="competency reveal">
+          <span>03</span>
+          <h3>P&amp;L &amp; Boutique Operations</h3>
+          <p>
+            Team of 30, 33 brands, $3.6M OTB managed. +38% YTD budget,
+            +40% productivity, #1 sunglasses rank in Macau.
+          </p>
+        </article>
+
+        <article class="competency reveal">
+          <span>04</span>
+          <h3>Team Couture Training</h3>
+          <p>
+            72 client advisors coached, 188 associates trained, 2 Global Best
+            Beauty Advisors, 17% of Global Service Stars.
+          </p>
+        </article>
+
+      </div>
+
+      <div class="metrics-strip reveal">
+        <div class="metric"><b>+38%</b><span>YTD budget</span></div>
+        <div class="metric"><b>+40%</b><span>Team productivity</span></div>
+        <div class="metric"><b>+76%</b><span>CRM revenue → $1.9M</span></div>
+        <div class="metric"><b>54%</b><span>Repeat purchase</span></div>
+        <div class="metric"><b>52%</b><span>O2O conversion</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       PRIVATE CONTACT & CONCIERGE FOOTER
+       SWAP: update LinkedIn URL and CV file path
+  ============================================================ -->
+  <footer id="contact" class="footer">
+    <div class="footer-grid reveal">
+
+      <div>
+        <p class="eyebrow">Private Contact</p>
+        <h2>Let’s begin a conversation.</h2>
+        <p>
+          Available immediately. Open to relocation.
+          Fluent in English, Cantonese, and Mandarin.
+        </p>
+      </div>
+
+      <div class="footer-actions">
+        <a href="https://linkedin.com/in/hollyiong" target="_blank" rel="noopener">
+          LinkedIn <span>↗</span>
+        </a>
+
+        <button class="copy-email" data-email="ionkgain@ymail.com">
+          ionkgain@ymail.com <span>Copy</span>
+        </button>
+
+        <!-- SWAP: upload your CV as assets/Holly-Iong-CV.pdf -->
+        <a href="assets/Holly-Iong-CV.pdf" download class="btn">
+          Download CV <span>↓</span>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Holly Iong</span>
+      <span>Macau SAR · Open to Relocation</span>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PROJECT MODAL
+  ============================================================ -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+
+    <div class="modal-panel" role="document">
+      <button class="modal-close" data-close aria-label="Close modal">×</button>
+
+      <div class="modal-carousel">
+        <div class="modal-images" id="modalImages"></div>
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous image">‹</button>
+        <button class="carousel-btn next" id="carouselNext" aria-label="Next image">›</button>
+        <div class="modal-dots" id="modalDots"></div>
+      </div>
+
+      <div class="modal-video-wrap" id="modalVideoWrap" hidden>
+        <video id="modalVideo" controls playsinline></video>
+      </div>
+
+      <div class="modal-body">
+        <p class="eyebrow" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="modal-metrics" id="modalMetrics"></div>
+        <div class="modal-case" id="modalCase"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
